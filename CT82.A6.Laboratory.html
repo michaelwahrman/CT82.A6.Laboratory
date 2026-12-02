@@ -1,0 +1,44 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>CT82.A6.Laboratory — the secret laboratory, the ride (coil off, a quarter of the panel, no panel labels)</title><style>
+:root{--bg:#fbfaf7;--fg:#1d1d1b;--mute:#5b5b57;--line:#d9d6cc;--code:#f0ede4;--accent:#8a5a00;--fail:#b3261e;--warn:#8a5a00;--rev:#1d4ed8}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#171715;--fg:#e9e7e1;--mute:#a9a69d;--line:#3a3934;--code:#24231f;--accent:#e0b25a;--fail:#ff8a80;--warn:#e0b25a;--rev:#93b4ff}}
+body{background:var(--bg);color:var(--fg);font:15px/1.55 system-ui,-apple-system,Segoe UI,sans-serif;max-width:1100px;margin:0 auto;padding:24px 16px}
+h1{font-size:1.6em}h2{font-size:1.3em;border-bottom:1px solid var(--line);padding-bottom:4px;margin-top:2em}h3{font-size:1.1em}
+table{border-collapse:collapse;display:block;overflow-x:auto;margin:1em 0;font-size:.92em}
+th,td{border:1px solid var(--line);padding:4px 8px;vertical-align:top;text-align:left}th{background:var(--code)}
+pre{background:var(--code);padding:12px;overflow-x:auto;white-space:pre-wrap;border-radius:4px;font-size:.88em}
+code{background:var(--code);padding:1px 4px;border-radius:3px;font-size:.92em}pre code{padding:0;background:none}
+a{color:var(--accent)} .FAIL{color:var(--fail);font-weight:600}.WARN{color:var(--warn);font-weight:600}.REVIEW{color:var(--rev);font-weight:600}
+.copy{float:right;font-size:.8em;cursor:pointer;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:3px;padding:2px 8px}
+</style></head><body><h1>CT82.A6.Laboratory — the secret laboratory, the ride (coil off, a quarter of the panel, no panel labels)</h1>
+<p>© 2026 Michael Wahrman. All rights reserved.</p>
+<p><strong>Label: F (fantasy / art) — assumed, not yet confirmed by Michael</strong> (ISSUES Q2).</p>
+<p>A6 is a copy of CT82.A5.Laboratory (A5 is left as it was) with only the changes below. Everything else is A5 as it was; see <code>../CT82.A5.Laboratory/CT82.A5.Laboratory.md</code>, and for how the ride, ladders and film look work, <code>../CT82.A2.Laboratory/CT82.A2.Laboratory.md</code>.</p>
+<p>Run: <code>node tools/serve_dev.js 8827</code> and open http://127.0.0.1:8827. In this app's browser pane the launch entry is <strong>ct82a6</strong>.</p>
+<h2>Michael's request for A6 (2026-12-02, verbatim)</h2>
+<ol><li>Turn off coil</li><li>Remove ¾ of the high voltage control panel</li><li>Remove signage on control panel</li></ol>
+<p>Item 20 (no invented thematic extras) still stands: nothing was added.</p>
+<h2>What changed</h2>
+<ul><li><strong>Coil off (item 30).</strong> The Tesla coil model stays, but the show no longer throws COIL. It now runs MAIN 0.5 s, LADDER 2.5 s,</li></ul>
+<p>  OVERLOAD 6.5–30 s, then LADDER off 34 s and MAIN off 37 s. COIL is off when the page opens, as before. With the coil off there are no strikes,   no streamers off its top and no corona glow (the coil's charge stays 0). The Jacob's ladders still arc and still throw bolts to each other,   because they run on MAIN and LADDER, not on the coil.</p>
+<ul><li><em>Liberty:</em> the coil's top glow and its point light used to brighten whenever any bolt flashed, the ladder bolts included. That made the switched-off coil look alive, so now they only respond while COIL is on.</li><li><em>Liberty:</em> the <strong>Coil</strong> button in the right-hand column and the <strong>C</strong> key still turn it on by hand. Item 30 did not say to remove them (ISSUES Q14).</li><li><strong>Three quarters of the wall panel removed (item 31).</strong> <strong>Kept: the left quarter</strong> as you face it, the end nearest the entry door</li></ul>
+<p>  (panel x −7.5 to −3.75 of 15). It holds:</p>
+<ul><li>the MAIN knife switch and its indicator lamp;</li><li>the first meter (the kilovolts meter);</li><li>three of the fourteen chase lamps;</li><li>the column of eight ladder lamps down the left edge;</li><li>two of the nine insulator stacks on top, with their cables up into the dark, and a short bus bar.</li></ul>
+<p>  <strong>Removed:</strong></p>
+<ul><li>the LADDER, COIL and OVERLOAD switches;</li><li>the VOLTAGE and BOLT RATE knobs;</li><li>three meters;</li><li>eleven chase lamps and the right-hand charge lamp column;</li><li>seven insulator stacks;</li><li>three quarters of the slate and its rails.</li></ul>
+<p>  The switches and knobs that are gone still work from the right-hand column and the keys.</p>
+<ul><li><em>Liberty:</em> which quarter to keep was my choice. I kept the one with MAIN, so the panel still has one working switch.</li><li><em>Liberty:</em> three of the four floor cables from the panel to the coil started on the removed part and are gone. The one that starts on the kept quarter stays.</li><li><em>Liberty:</em> the <strong>Panel</strong> camera view is re-aimed at the quarter that is left, straight in front of it. The old aim pointed at bare wall, and a bench in the foreground blocked the view.</li><li><strong>Panel signage removed (item 32).</strong> Removed: the DANGER · HIGH TENSION plate, the MAIN switch's name plate, and the meter's name (KILOVOLTS)</li></ul>
+<p>  printed on its dial. (The other switch and knob plates went with their parts in item 31.)</p>
+<ul><li><em>Liberty:</em> the meter keeps its scale numbers (0–100) and tick marks. I treated them as part of the instrument, not signage (ISSUES Q15).</li></ul>
+<h2>Files</h2>
+<p>As A5, renamed: <code>index.html</code>, <code>CT82.A6.Laboratory_lab.js</code>, <code>_gl.js</code>, <code>_main.js</code>, <code>_rec.js</code>, <code>lib/</code>, <code>tools/</code> (port 8827), <code>reference/</code>, <code>images/</code>, <code>CT82.A6.Laboratory.md</code>, <code>ISSUES.md</code>, <code>LICENSES.md</code>, <code>research/INDEX.md</code> (each with an <code>.html</code> twin). The info panel text says the coil stays off and only MAIN is left on the panel.</p>
+<h2>Checked, and not checked (2026-12-02)</h2>
+<p><strong>Checked:</strong></p>
+<ul><li>All four scripts pass a syntax check.</li><li>In the app's browser pane the page loads with no console errors.</li><li>At 14 s into the show, MAIN, LADDER and OVERLOAD are on and COIL is off.</li><li>Stepping the show from 14 s to 29 s made only ladder-to-ladder bolts (25 of them); there were no coil strikes or streamers, and the coil's charge stayed 0.</li><li>I took one picture of the room (wide view, show at 14 s) and one of the remaining panel and looked at both.</li></ul>
+<p><strong>Not checked:</strong></p>
+<ul><li>clicking the MAIN switch on the panel with a mouse;</li><li>the whole ride in real time;</li><li>the frame rate on a real screen (the pane was hidden);</li><li>a movie;</li><li>MIDI with a device;</li><li>phones, Firefox and Safari.</li></ul>
+<h2>Pictures (<code>images/</code>)</h2>
+<p><code>CT82.A6.Laboratory_room.jpg</code> (the hall, wide view, show at 14 s: the coil is dark and the ladders are arcing) and <code>CT82.A6.Laboratory_panel.jpg</code> (the remaining quarter of the panel, Panel view).</p><script>
+document.querySelectorAll('pre').forEach(function(p){var b=document.createElement('button');b.className='copy';b.textContent='Copy';
+b.onclick=function(){var t=p.querySelector('code').innerText;try{navigator.clipboard.writeText(t);b.textContent='Copied';}catch(e){b.textContent='Select and copy';}};
+p.insertBefore(b,p.firstChild);});
+</script></body></html>
